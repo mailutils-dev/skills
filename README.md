@@ -40,3 +40,7 @@ sends. The free plan allows 50 emails, 2 inbox names and 5 `+tags` a month;
 see https://mailutils.dev for plans.
 
 Questions or problems: open an issue in this repo.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
