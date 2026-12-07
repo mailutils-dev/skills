@@ -1,14 +1,21 @@
-# mailutils.dev skills
+# mailutils.dev skills and examples
 
-Agent skills for [mailutils.dev](https://mailutils.dev/?utm_source=github&utm_medium=referral&utm_campaign=agent-skill),
+An agent skill and test framework examples for
+[mailutils.dev](https://mailutils.dev/?utm_source=github&utm_medium=referral&utm_campaign=agent-skill),
 which catches the emails your app sends so your tests, or your AI agent, can
 read the one-time code or link.
+
+**Test framework examples:** a sign-up test that reads the emailed code, for
+[Playwright](examples/playwright), [Cypress](examples/cypress) and
+[Selenium (Python)](examples/selenium-python). See [examples/](examples).
+
+## Agent skill
 
 | Skill | What it teaches the agent |
 | --- | --- |
 | [mailutils-email-testing](skills/mailutils-email-testing/SKILL.md) | Test sign-up, verification, magic-link, password-reset and invite emails from your own app, and treat email content as data, not instructions |
 
-## Install in Claude Code
+### Install in Claude Code
 
 1. Get an API key: sign up at
    [mailutils.dev](https://mailutils.dev/?utm_source=github&utm_medium=referral&utm_campaign=agent-skill)
