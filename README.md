@@ -1,13 +1,12 @@
-# mailutils.dev skills and examples
+# mailutils.dev skills
 
-An agent skill and test framework examples for
+Agent skills for
 [mailutils.dev](https://mailutils.dev/?utm_source=github&utm_medium=referral&utm_campaign=agent-skill),
 which catches the emails your app sends so your tests, or your AI agent, can
 read the one-time code or link.
 
-**Test framework examples:** a sign-up test that reads the emailed code, for
-[Playwright](examples/playwright), [Cypress](examples/cypress) and
-[Selenium (Python)](examples/selenium-python). See [examples/](examples).
+Looking for test framework examples (Playwright, Cypress, Selenium)? See
+[github.com/mailutils-dev/examples](https://github.com/mailutils-dev/examples).
 
 ## Agent skill
 
